@@ -40,7 +40,7 @@ def leer_resultados() -> tuple[int, int, int]:
 
     while ganados + empatados + perdidos == 0:
         print("Error: el equipo debe haber jugado al menos un partido.")
-        ganados: int = leer_puntos_equipo("Partidos ganados: ")
+        ganados: int = leer_puntos_equipo("Partidos victoriosos: ")
         empatados: int = leer_puntos_equipo("Partidos empatados: ")
         perdidos: int = leer_puntos_equipo("Partidos perdidos: ")
     return ganados, empatados, perdidos
