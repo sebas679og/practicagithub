@@ -88,7 +88,7 @@ def mostrar_reporte(
     clasificacion: str = clasificar_rendimiento(rendimiento)
 
     print("\n--- Reporte estadístico ---")
-    print(f"Equipo: {nombre}")
+    print(f"Nombre del Equipo: {nombre}")
     print(f"Partidos jugados: {partidos}")
     print(f"Partidos ganados: {ganados}")
     print(f"Partidos empatados: {empatados}")
