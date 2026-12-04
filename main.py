@@ -29,7 +29,7 @@ def leer_nombre_equipo() -> str:
     while not nombre:
         nombre = input("Nombre del equipo: ").strip()
         if not nombre:
-            print("Error: el nombre del equipo no puede estar vacío.")
+            print("Error: el nombre del equipo no puede estar desocupado.")
     return nombre
 
 
