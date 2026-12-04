@@ -92,7 +92,7 @@ def mostrar_reporte(
     print(f"Partidos jugados: {partidos}")
     print(f"Partidos ganados: {ganados}")
     print(f"Partidos empatados: {empatados}")
-    print(f"Partidos perdidos: {perdidos}")
+    print(f"Partidos llenos de fracasos: {perdidos}")
     print(f"Goles a favor: {goles_favor}")
     print(f"Goles en contra: {goles_contra}")
     print(f"Diferencia de goles: {diferencia_goles:+d}")
