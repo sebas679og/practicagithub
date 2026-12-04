@@ -90,7 +90,7 @@ def mostrar_reporte(
     print("\n--- Reporte estadístico ---")
     print(f"Nombre del Equipo: {nombre}")
     print(f"Partidos jugados: {partidos}")
-    print(f"Partidos ganados: {ganados}")
+    print(f"Juegos maravillosos: {ganados}")
     print(f"Partidos empatados: {empatados}")
     print(f"Partidos llenos de fracasos: {perdidos}")
     print(f"Goles a favor: {goles_favor}")
